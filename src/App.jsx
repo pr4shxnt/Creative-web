@@ -30,7 +30,6 @@ export default function App() {
       >
         <Navbar />
 
-        {/* Hero Section */}
         <div className="relative max-w-7xl mx-auto z-10 pt-48 pb-20 px-8 flex flex-col items-start text-start">
           <h1 className="text-6xl md:text-4xl font-bold tracking-tight mb-6 huly-gradient-text max-w-3xl leading-[1.1]">
             Automate your Governance, Risk, and Compliance (GRC) program
@@ -58,7 +57,6 @@ export default function App() {
           </button>
         </div>
 
-        {/* Background Beam Effect */}
         <div className="absolute inset-0 z-0 pointer-events-none">
           <LaserFlow
             horizontalBeamOffset={0.19}
@@ -76,7 +74,6 @@ export default function App() {
           />
         </div>
 
-        {/* Background Reveal Image */}
         <img
           ref={revealImgRef}
           src={image}
