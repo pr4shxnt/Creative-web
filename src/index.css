@@ -92,3 +92,53 @@ body {
   z-index: 10;
   pointer-events: none;
 }
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(138, 196, 0, 0.2);
+  transform: translateY(-4px);
+}
+
+.compliance-badge {
+  transition: transform 0.3s ease;
+}
+
+.compliance-badge:hover {
+  transform: translateY(-4px);
+}
+
+.stat-card {
+  position: relative;
+}
+
+.stat-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(138, 196, 0, 0.05) 0%,
+    rgba(138, 196, 0, 0) 70%
+  );
+  pointer-events: none;
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: none;
+  transition: color 0.2s ease;
+  font-size: 0.875rem;
+}
+
+.footer-link:hover {
+  color: #8AC400;
+}
+
